@@ -1,0 +1,1 @@
+![SPOJ](https://github.com/dimitarminchev/SPOJ0/wiki/spoj.png)
