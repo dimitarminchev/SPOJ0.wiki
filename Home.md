@@ -1,7 +1,7 @@
 # SPOJ
 Simple Programming Contests Online Judge System.
 
-## WiKiContent
+## Contents
 1. [Installation](Installation)
 2. [Administration](Administration)
 3. [Database](Database)
