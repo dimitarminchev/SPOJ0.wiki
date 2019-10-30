@@ -1,12 +1,17 @@
 # Installation
 This documents describes the SPOJ installation procedure.
 
-- Ubuntu 18.04.2 Installation
+## Contents
+- Release Cycle
+- Ubuntu 18.04 Long Term Support Installation
 - Ubuntu 17.10 Installation
 - Raspberry Pi Installation
 
-## Ubuntu 18.04.2 Installation
-- Download and Install [Ubuntu Server 18.04.2 LTS](http://releases.ubuntu.com/18.04/ubuntu-18.04.2-live-server-amd64.iso.torrent)]
+## Release Cycle
+Read the [Ubuntu Release Cycle](https://ubuntu.com/about/release-cycle) for end of support information about the Ubuntu Linux distributions. For example Ubuntu 18.04 end of life is Apr 2023.
+
+## Ubuntu 18.04 Long Term Support Installation
+- Download and Install [Ubuntu Server 18.04 Long Term Support](http://releases.ubuntu.com/18.04/ubuntu-18.04.3-live-server-amd64.iso.torrent)
 - Log in and execute following lines:
 ```
 git clone https://github.com/dimitarminchev/spoj0.git
@@ -15,7 +20,7 @@ sudo ./spoj0-install.sh
 ```
 
 ### LAMP
-- ubuntu 18.04.02 
+- ubuntu 18.04 
 - apache 2.4.29
 - mysql 5.7.26
 - php 7.2.17
