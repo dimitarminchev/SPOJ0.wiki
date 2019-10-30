@@ -25,7 +25,7 @@ sudo ./spoj0-install.sh
 - mysql 5.7.26
 - php 7.2.17
 
-### Ubuntu 18.04.2 Compilers
+### Ubuntu 18.04 Compilers
 - gcc 7.4.0 
 - javac 11.0.2
 - mono 4.6.2.0
