@@ -1,4 +1,6 @@
-# Инсталиране
+# Installation
+This documents describes the SPOJ installation procedure.
+
 - Ubuntu 18.04.2 Installation
 - Ubuntu 17.10 Installation
 - Raspberry Pi Installation
